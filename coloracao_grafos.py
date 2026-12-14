@@ -1,4 +1,3 @@
-# Atividade 03 - Teoria de Grafos
 # Problema: agendar os exames finais de 6 disciplinas sem que duas
 # disciplinas com alunos em comum caiam no mesmo período.
 # Isso é um problema de Coloração de Grafos: cada cor é um período,
