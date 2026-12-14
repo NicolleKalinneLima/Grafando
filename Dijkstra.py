@@ -1,4 +1,3 @@
-# Atividade 02 - Teoria de Grafos
 # Problema: a partir do Centro de Distribuição, encontrar a rota de menor
 # custo até cada posto da rede logística.
 # Isso é um problema de Caminho Mínimo, resolvido aqui com o
