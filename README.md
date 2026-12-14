@@ -12,9 +12,9 @@ Projeto desenvolvido na disciplina de Teoria dos Grafos do curso de Ciência da 
 
 | Arquivo | Problema | Algoritmo | Conceitos |
 |---|---|---|---|
-| [`Atv.01.py`](Atv.01.py) | Interligar 5 escritórios com o menor custo de cabeamento | **Kruskal** | Árvore Geradora Mínima, Union-Find |
-| [`Atv.02.py`](Atv.02.py) | Rota de menor custo de um centro de distribuição até 14 postos | **Dijkstra** | Caminho mínimo, fila de prioridade (`heapq`) |
-| [`Atv.03.py`](Atv.03.py) | Agendar 6 provas finais sem conflito de alunos | **Backtracking** | Coloração de grafos, número cromático |
+| [`kruskal.py`](kruskal.py) | Interligar 5 escritórios com o menor custo de cabeamento | **Kruskal** | Árvore Geradora Mínima, Union-Find |
+| [`dijkstra.py`](dijkstra.py) | Rota de menor custo de um centro de distribuição até 14 postos | **Dijkstra** | Caminho mínimo, fila de prioridade (`heapq`) |
+| [`coloracao_grafos.py`](coloracao_grafos.py) | Agendar 6 provas finais sem conflito de alunos | **Backtracking** | Coloração de grafos, número cromático |
 
 ---
 
