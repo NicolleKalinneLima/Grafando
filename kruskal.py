@@ -1,4 +1,3 @@
-# Atividade 01 - Teoria de Grafos
 # Problema: interligar 5 escritórios com o menor custo total de cabeamento.
 # Isso é um problema de Árvore Geradora Mínima (AGM / MST),
 # resolvido aqui com o Algoritmo de Kruskal.
