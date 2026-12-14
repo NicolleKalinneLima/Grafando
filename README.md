@@ -72,9 +72,9 @@ Não há dependências externas, apenas Python 3.
 ```bash
 git clone https://github.com/NicolleKalinneLima/Grafando.git
 cd Grafando
-python Atv.01.py
-python Atv.02.py
-python Atv.03.py
+python kruskal.py
+python dijkstra.py
+python coloracao_grafos.py
 ```
 
 ---
